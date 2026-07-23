@@ -56,8 +56,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sanghoseo&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Sangho's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanghoseo&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sanghoseo&theme=transparent" alt="Sangho's GitHub stats" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sanghoseo&theme=transparent" alt="Most used languages" />
 
 <br />
 
